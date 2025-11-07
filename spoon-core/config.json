@@ -1,0 +1,20 @@
+{
+    "providers": {
+    "gemini": {
+      "api_key": "",
+      "model": "gemini-2.5-flash",
+      "max_tokens": 4096,
+      "temperature": 0.3,
+      "timeout": 30,
+      "retry_attempts": 1
+    }
+  },
+  "llm_settings": {
+    "default_provider": "gemini",
+    "fallback_chain": ["gemini"],
+    "enable_monitoring": true,
+    "enable_caching": true,
+    "enable_debug_logging": false,
+    "max_concurrent_requests": 1
+  }
+}
