@@ -1,0 +1,52 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+demo-env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Spoon-core internal files (giữ nguyên, không commit)
+spoon-core/spoon-env/
+spoon-core/spoon_ai_sdk.egg-info/
+spoon-core/__pycache__/
+spoon-core/**/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spoon-core (giữ nguyên, không commit thay đổi)
+# spoon-core/  # Uncomment nếu muốn ignore toàn bộ spoon-core

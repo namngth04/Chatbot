@@ -1,0 +1,17 @@
+{
+  "include": [
+    "src",
+    "examples"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    ".venv",
+    "spoon-core/spoon-env"
+  ],
+  "extraPaths": [
+    "spoon-core"
+  ],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic"
+}
+
