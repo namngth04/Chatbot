@@ -1,0 +1,76 @@
+{
+  "employees": [
+    {
+      "name": "Nguyễn Văn A",
+      "department": "HCNS",
+      "department_code": "HR",
+      "title": "Chuyên viên nhân sự",
+      "email": "nguyenvana@example.com",
+      "phone": "+84-987-111-001"
+    },
+    {
+      "name": "Trần Thị B",
+      "department": "Kinh doanh",
+      "department_code": "SALE",
+      "title": "Trưởng nhóm sale",
+      "email": "tranthib@example.com",
+      "phone": "+84-987-222-002"
+    },
+    {
+      "name": "Phạm Minh C",
+      "department": "An toàn thông tin",
+      "department_code": "SEC",
+      "title": "Trưởng bộ phận SecOps",
+      "email": "minhc@example.com",
+      "phone": "+84-987-333-003"
+    },
+    {
+      "name": "Lê Ngọc D",
+      "department": "Phát triển sản phẩm",
+      "department_code": "PROD",
+      "title": "Product Manager",
+      "email": "ngocd@example.com",
+      "phone": "+84-987-444-004"
+    },
+    {
+      "name": "Đặng Hoàng E",
+      "department": "Kỹ thuật",
+      "department_code": "ENG",
+      "title": "Engineering Lead",
+      "email": "hoange@example.com",
+      "phone": "+84-987-555-005"
+    }
+  ],
+  "departments": [
+    {
+      "name": "Hành chính - Nhân sự",
+      "code": "HR",
+      "manager": "Nguyễn Văn A",
+      "email": "hr@example.com"
+    },
+    {
+      "name": "Kinh doanh",
+      "code": "SALE",
+      "manager": "Trần Thị B",
+      "email": "sales@example.com"
+    },
+    {
+      "name": "An toàn thông tin",
+      "code": "SEC",
+      "manager": "Phạm Minh C",
+      "email": "security@example.com"
+    },
+    {
+      "name": "Phát triển sản phẩm",
+      "code": "PROD",
+      "manager": "Lê Ngọc D",
+      "email": "product@example.com"
+    },
+    {
+      "name": "Kỹ thuật",
+      "code": "ENG",
+      "manager": "Đặng Hoàng E",
+      "email": "engineering@example.com"
+    }
+  ]
+}

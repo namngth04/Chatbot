@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hr_directory",
+    "title": "Directory",
+    "path": "data/hr/directory.json",
+    "source": "hr",
+    "source_type": "json",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "policies_benefits",
+    "title": "Chinh Sach Phuc Loi NeoSpoon",
+    "path": "data/policies/benefits.md",
+    "source": "policies",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "policies_handbook",
+    "title": "Nội Quy Công Ty NeoSpoon",
+    "path": "data/policies/handbook.md",
+    "source": "policies",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "policies_security",
+    "title": "Chính Sách Bảo Mật Thông Tin",
+    "path": "data/policies/security.md",
+    "source": "policies",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "processes_leave",
+    "title": "Quy Trình Xin Nghỉ Phép",
+    "path": "data/processes/leave.md",
+    "source": "processes",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "processes_onboarding",
+    "title": "Quy Trình Onboarding Nhân Viên Mới",
+    "path": "data/processes/onboarding.md",
+    "source": "processes",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  },
+  {
+    "id": "processes_remote",
+    "title": "Quy Trình Đăng Ký Làm Việc Từ Xa",
+    "path": "data/processes/remote.md",
+    "source": "processes",
+    "source_type": "markdown",
+    "updated_at": "2025-11-08T21:45:58+00:00",
+    "tags": [],
+    "version": "1.0"
+  }
+]

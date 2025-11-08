@@ -1,0 +1,52 @@
+{
+  "providers": {
+    "gemini": {
+      "api_key": "${GEMINI_API_KEY}",
+      "model": "gemini-2.0-flash",
+      "max_tokens": 4096,
+      "temperature": 0.2,
+      "timeout": 30,
+      "retry_attempts": 2
+    }
+  },
+  "llm_settings": {
+    "default_provider": "gemini",
+    "fallback_chain": ["gemini"],
+    "enable_monitoring": true,
+    "enable_caching": true,
+    "enable_debug_logging": false,
+    "max_concurrent_requests": 5
+  },
+  "agents": {
+    "internal_chatbot": {
+      "class": "SpoonReactMCP",
+      "description": "Internal policy/process assistant backed by MCP tools.",
+      "aliases": ["internal", "policy"],
+      "config": {
+        "max_steps": 8,
+        "tool_choice": "auto"
+      },
+      "tools": [
+        {
+          "name": "policy_lookup",
+          "type": "builtin",
+          "description": "Tra cứu nội quy, chính sách.",
+          "enabled": true
+        },
+        {
+          "name": "process_guide",
+          "type": "builtin",
+          "description": "Tra cứu quy trình nội bộ.",
+          "enabled": true
+        },
+        {
+          "name": "hr_directory",
+          "type": "builtin",
+          "description": "Tra cứu thông tin nhân sự/phòng ban.",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}
+
